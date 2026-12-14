@@ -1,0 +1,6 @@
+{
+	"description": "Agent plugins for okfit, the tooling for the Open Knowledge Format",
+	"name": "okfit",
+	"owner": { "name": "okfit-dev" },
+	"plugins": []
+}
