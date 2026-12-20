@@ -41,7 +41,7 @@ jobs:
       contents: read
       id-token: write
     steps:
-      - uses: savvy-web/silk@v6
+      - uses: savvy-web/silk@dev
         with:
           plan-id: ${{ inputs.plan-id }}
           api-url: https://staging-api.savvyweb.systems/v1/silk
@@ -51,7 +51,7 @@ jobs:
     if: github.event_name != 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
-      - uses: savvy-web/silk@v6
+      - uses: savvy-web/silk@dev
         with:
           plan: |
             {
