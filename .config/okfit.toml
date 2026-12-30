@@ -1,5 +1,8 @@
 #:schema https://raw.githubusercontent.com/spencerbeggs/okfit/main/schemas/1.0/config.json
 
-[bundle]
-path = "okf"
-profile = "software-project"
+[checkouts.shared]
+repo = "okfit-dev/okf"
+path = "bundles/shared"
+kind = "clone"
+access = "read-write"
+purpose = "The knowledge bundles of every okfit repository"
