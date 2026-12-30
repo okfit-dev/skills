@@ -44,3 +44,6 @@ docs/superpowers/
 /.okfit.local.toml
 /okfit.local.toml
 /.config/okfit.local.toml
+
+# The knowledge bundles, mounted by `okfit bundles mount` (.config/okfit.toml)
+/bundles/shared/
