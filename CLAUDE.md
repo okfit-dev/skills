@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-okfit-dev's Claude Code plugin marketplace. The manifest is `.claude-plugin/marketplace.json`; validate it with the command in README.md.
+okfit-dev's plugin marketplace. The manifests are `.claude-plugin/marketplace.json` (Claude Code) and `.github/plugin/marketplace.json` (GitHub Copilot); validate the first with the command in README.md. A release of okfit's plugin moves the `sha` in both through `.github/workflows/update-okfit-plugin.yml`.
 
 - The pages about this repository are the bundle `marketplace` of `okfit-dev/okf`, which every okfit repository mounts. They are the submodule `okf/`, at the commit that this repository was written against. After `pnpm install`, and after a pull, get them with `pnpm exec okfit bundles mount`. `pnpm exec okfit bundles update` moves the submodule to the newest pages and stages that, for you to commit.
 - Start at `okf/marketplace/index.md`. A page goes in the bundle of the repository whose work would make it wrong, and what affects several repositories goes in `tooling`.

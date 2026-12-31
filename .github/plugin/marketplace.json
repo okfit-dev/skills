@@ -1,0 +1,25 @@
+{
+	"name": "okfit",
+	"metadata": {
+		"description": "Agent plugins for okfit, the tooling for the Open Knowledge Format",
+		"version": "1.0.0"
+	},
+	"owner": {
+		"name": "okfit-dev"
+	},
+	"plugins": [
+		{
+			"name": "okfit",
+			"description": "Teaches AI coding agents the Open Knowledge Format and keeps a repository's knowledge bundles current",
+			"homepage": "https://github.com/okfit-dev/okfit",
+			"license": "MIT",
+			"repository": "https://github.com/okfit-dev/okfit",
+			"source": {
+				"source": "github",
+				"repo": "okfit-dev/okfit",
+				"path": "plugin/builds/copilot",
+				"sha": "661ee9694658fcc4fc6ef5674c47a562cbdaf840"
+			}
+		}
+	]
+}
