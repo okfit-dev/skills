@@ -1,0 +1,48 @@
+# Moves the okfit plugin to a released commit, in both manifests and in one pull request that merges when its checks
+# pass. A direct commit is not possible: main requires the Savvy Web check. okfit-dev/okfit starts this workflow when it
+# publishes a release of @okfit/ai-plugins (its skills-marketplace.yml).
+name: Update the okfit plugin
+run-name: Update the okfit plugin to ${{ inputs.sha }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      sha:
+        description: Full SHA of the okfit-dev/okfit commit that holds the built plugin
+        required: true
+        type: string
+
+# The app's token does the writing.
+permissions:
+  contents: read
+
+concurrency:
+  group: update-okfit-plugin
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Open the pull request
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Move both entries
+        uses: spencerbeggs/ai-plugin-marketplace-manager@v2
+        with:
+          app-client-id: ${{ vars.APP_CLIENT_ID }}
+          app-private-key: ${{ secrets.APP_PRIVATE_KEY }}
+          json: |
+            {
+              "plugins": [
+                { "name": "okfit", "marketplace": "claude-code", "sha": "${{ inputs.sha }}" },
+                { "name": "okfit", "marketplace": "copilot", "sha": "${{ inputs.sha }}" }
+              ]
+            }
+          mode: pr
+          branch: chore/update-okfit-plugin
+          auto-merge: squash

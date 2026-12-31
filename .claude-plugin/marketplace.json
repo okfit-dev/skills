@@ -1,6 +1,19 @@
 {
 	"description": "Agent plugins for okfit, the tooling for the Open Knowledge Format",
 	"name": "okfit",
-	"owner": { "name": "okfit-dev" },
-	"plugins": []
+	"owner": {
+		"name": "okfit-dev"
+	},
+	"plugins": [
+		{
+			"description": "Teaches AI coding agents the Open Knowledge Format and keeps a repository's knowledge bundles current",
+			"name": "okfit",
+			"source": {
+				"path": "plugin/builds/claude",
+				"sha": "661ee9694658fcc4fc6ef5674c47a562cbdaf840",
+				"source": "git-subdir",
+				"url": "https://github.com/okfit-dev/okfit.git"
+			}
+		}
+	]
 }
