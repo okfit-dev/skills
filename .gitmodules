@@ -1,0 +1,4 @@
+[submodule "shared"]
+	path = okf
+	url = https://github.com/okfit-dev/okf.git
+	shallow = true
