@@ -92,7 +92,8 @@
 		"**/docs/superpowers",
 		"**/__test__/**/fixtures/**",
 		"**/__fixtures__/**",
-		"**/.repos"
+		"**/.repos",
+		"okf"
 	],
 	"noBanner": true
 }
