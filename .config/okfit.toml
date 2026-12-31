@@ -1,4 +1,4 @@
-#:schema https://raw.githubusercontent.com/spencerbeggs/okfit/main/schemas/1.0/config.json
+#:schema https://raw.githubusercontent.com/okfit-dev/okfit/main/schemas/1.0/config.json
 
 # The submodule `okf` holds the pages of all okfit's repositories, at the commit this repository was written against:
 # `pnpm exec okfit bundles mount` gets it, and `okfit bundles update` moves it on.
