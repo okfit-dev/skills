@@ -10,7 +10,7 @@
 			"name": "okfit",
 			"source": {
 				"path": "plugin/builds/claude",
-				"sha": "9c7d58ad54403dadf75363a4f2461b93090e1228",
+				"sha": "10ed95388fb50d135fb65f8d7515a7f48fc35aaf",
 				"source": "git-subdir",
 				"url": "https://github.com/okfit-dev/okfit.git"
 			}
